@@ -1,0 +1,13 @@
+{
+  "name": "log-analyzer-assessment",
+  "version": "1.0.0",
+  "description": "Streaming CLI log analyzer for mixed-format web service logs.",
+  "type": "commonjs",
+  "scripts": {
+    "analyze": "node src/analyze.js",
+    "generate": "node scripts/generate-sample.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
